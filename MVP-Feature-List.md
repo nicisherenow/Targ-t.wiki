@@ -33,5 +33,5 @@ Targét, a consumer shopping app, is a website to shop around for everyday needs
 ### Search bar
 - Users will be able to search based on items or category of item
 
-### 
+### Wishlist to Cart
 - Users will be able to move their whole wishlist into their cart
