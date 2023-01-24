@@ -11,7 +11,7 @@
 ## Cart
 ### Display
 
-<img width="1104" alt="image" src="https://user-images.githubusercontent.com/110574773/214181042-6b488915-a016-4287-8fe4-98871d76a0a6.png">
+<img width="1070" alt="image" src="https://user-images.githubusercontent.com/110574773/214182175-fb497682-8e85-4c83-b0c4-8cf5d5201fc8.png">
 
 - location of cart button and margins for white-space
 
