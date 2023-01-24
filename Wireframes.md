@@ -1,5 +1,11 @@
 # Wireframes for Targét
 ## Reviews 
+### Display item and review location
+
+<img width="1103" alt="image" src="https://user-images.githubusercontent.com/110574773/214183089-9483a5a5-6efa-4c87-938d-40a565a1c150.png">
+
+- Display item page will have a single image as well as quantity and add to cart button review access point is also highlighted, will add additional button for wishlist when working with that feature, will be located next to add to cart button but it will be smaller.
+
 ### Review Statistics
 
 <img width="284" alt="image" src="https://user-images.githubusercontent.com/110574773/214160740-eb0314a7-a5f7-4846-b67f-7490b0a904b1.png">
