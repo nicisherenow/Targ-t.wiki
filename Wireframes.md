@@ -8,9 +8,15 @@
 
 <img width="682" alt="image" src="https://user-images.githubusercontent.com/110574773/214160883-57fc250b-25dd-4910-8e84-61f28e34be39.png">
 
-## Wishlist
+## Cart
 ### Display
 
-<img width="1059" alt="image" src="https://user-images.githubusercontent.com/110574773/214161051-16090143-6b98-4a75-9dfc-32625c8e5a89.png">
+<img width="1104" alt="image" src="https://user-images.githubusercontent.com/110574773/214181042-6b488915-a016-4287-8fe4-98871d76a0a6.png">
 
-- I think my wishlist idea is more intuitive than the 'save for later' option available on the actual target website
+- location of cart button and margins for white-space
+
+### Inside the cart
+
+<img width="1074" alt="image" src="https://user-images.githubusercontent.com/110574773/214181778-a83a7c7d-3538-4f7d-b66c-c53504b865a2.png">
+
+- inside the cart including pricing, removal, purchase, and quantity update (move to wishlist as well)
