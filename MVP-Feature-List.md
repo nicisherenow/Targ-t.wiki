@@ -14,16 +14,16 @@ Targét, a consumer shopping app, is a website to shop around for everyday needs
 - Users will be able to update their reviews
 - Users will be able to remove their reviews
 
+## Cart
+- Users will be able to view the items in their cart including the price and applicable tax
+- Users will be able to update their cart
+- Users will be able to checkout assuming they are ready to do so
+
 ## Wishlist
 - Users will be able to create a wishlist of things they would like to purchase
 - Users will be able to view the wishlist they have made
 - Users will be able to update the wishlist they have made
 - Users will be able to delete the wishlist they have made
-
-## Cart
-- Users will be able to view the items in their cart including the price and applicable tax
-- Users will be able to update their cart
-- Users will be able to checkout assuming they are ready to do so
 
 ## Store
 - Users will be able to select which store they frequent which will show the hours of operation as well as City, State
