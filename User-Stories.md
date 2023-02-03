@@ -24,7 +24,7 @@
 ### Update
 - As a registered user, I would like to be able to update the contents of my cart.
 - While on the cart page, I would like to be able to increase quantity or remove items from my cart.
-## Delete
+### Delete
 - As a registered user, I would like to be able to purchase the items in my cart
 - I would like to be able to clear all items from my cart or checkout if I'm happy with the items in my cart.
 
