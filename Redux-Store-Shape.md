@@ -1,0 +1,3 @@
+# Targét Redux Store Shape
+
+## 
