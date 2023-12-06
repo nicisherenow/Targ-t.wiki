@@ -25,10 +25,6 @@ Targét, a consumer shopping app, is a website to shop around for everyday needs
 - Users will be able to update the wishlist they have made
 - Users will be able to delete the wishlist they have made
 
-## Store
-- Users will be able to select which store they frequent which will show the hours of operation as well as City, State
-- Users will be able to update which store they frequent whenever they feel the need to do so
-
 ## Bonus Features
 ### Search bar
 - Users will be able to search based on items or category of item
